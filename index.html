@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qyra Profile</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div class="topbar">
+  <div class="logo">QYRA</div>
+  <div class="controls">
+    <input id="usernameInput" placeholder="Roblox username">
+    <button onclick="loadProfile()">Load</button>
+    <button onclick="toggleTheme()">Theme</button>
+    <button onclick="toggleMusic()">Music</button>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="profile">
+    <img id="avatar" class="avatar">
+    <h1 id="username">Username</h1>
+    <p id="bio">Roblox Profile Hub</p>
+    <div class="stats">
+      <span id="followers">Followers: -</span>
+      <span id="following">Following: -</span>
+      <span id="created">Join Date: -</span>
+    </div>
+  </div>
+
+  <div class="links" id="links"></div>
+
+  <div class="analytics">
+    <p id="views"></p>
+  </div>
+
+</div>
+
+<audio id="music" loop>
+<source src="sample.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
